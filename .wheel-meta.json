@@ -1,0 +1,22 @@
+{
+  "wheel_id": 972,
+  "structure": "umbrella",
+  "slug": "melbourneeastkitchenrenovation-155",
+  "project": "kitchen-renovations-eastern-melbourne-budget-tips-f6a6d128dc485",
+  "parent_t1_ref": "melbourneeastkitchenrenovation-014",
+  "node_role": "buffer",
+  "money_target": "melbourneeastkitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations eastern melbourne budget tips",
+  "intended_url": "https://sitesau.github.io/melbourneeastkitchenrenovation-155/",
+  "tier": "T2",
+  "writeback_nonce": "7c2b4ee58f3d40d3",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/kitchen-renovations-eastern-melbourne-melbourneeastkitchenrenovation-014/",
+      "anchor": "Kitchen Renovations Eastern Melbourne: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
